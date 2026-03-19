@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:test_part3/post.dart';
+import 'package:test_part3/data/post.dart';
 import 'package:http/http.dart' as http;
-import 'package:test_part3/user.dart';
+import 'package:test_part3/data/user.dart';
 
 //TODO [注] このファイルは編集不可！！
 
